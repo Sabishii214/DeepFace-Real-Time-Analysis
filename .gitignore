@@ -1,0 +1,9 @@
+__pycache__/
+Output/General_Output/*.mp4
+Output/Webcam_Output/*.mp4
+utils/__pycache__/
+models/__pycache__/
+*.pt
+Output/*_Output/
+Input/*.mp4
+venv/

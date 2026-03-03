@@ -1,0 +1,9 @@
+deepface
+opencv-python
+numpy
+pandas
+tensorflow
+mtcnn
+ultralytics
+tf-keras
+omegaconf
